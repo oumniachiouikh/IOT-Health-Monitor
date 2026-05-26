@@ -119,6 +119,6 @@ Node-RED is configured to send email alerts via Gmail SMTP when:
 
 ## Author
 
-**Oumnia Chiouikh** — M1 LAS, Université de Franche-Comté
+**Oumnia Chiouikh** — M1 IOT, Université Marie et Louis Pasteur
 
 *Project supervised by Joseph Azar (LAS module — Réalisation et développement d'applications IoT).*
