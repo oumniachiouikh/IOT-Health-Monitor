@@ -1,0 +1,17 @@
+node_modules/
+node-red/data/node_modules/
+influxdb/data/
+grafana/data/
+build/
+*.o
+*.obj
+*.exe
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+__pycache__/
+*.pyc
+.env
