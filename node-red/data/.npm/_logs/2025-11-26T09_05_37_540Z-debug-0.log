@@ -1,0 +1,973 @@
+0 verbose cli /usr/local/bin/node /usr/local/bin/npm
+1 info using npm@10.8.2
+2 info using node@v20.19.5
+3 silly config load:file:/usr/local/lib/node_modules/npm/npmrc
+4 silly config load:file:/data/.npmrc
+5 silly config load:file:/usr/src/node-red/.npmrc
+6 silly config load:file:/usr/local/etc/npmrc
+7 verbose title npm remove node-red-contrib-influxdb3
+8 verbose argv "remove" "--no-audit" "--no-update-notifier" "--no-fund" "--save" "node-red-contrib-influxdb3"
+9 verbose logfile logs-max:10 dir:/data/.npm/_logs/2025-11-26T09_05_37_540Z-
+10 verbose logfile /data/.npm/_logs/2025-11-26T09_05_37_540Z-debug-0.log
+11 silly packumentCache heap:2197815296 maxSize:549453824 maxEntrySize:274726912
+12 silly logfile done cleaning log files
+13 silly idealTree buildDeps
+14 silly reify mark retired [ '/data/node_modules/@babel/runtime' ]
+15 silly reify mark retired [ '/data/node_modules/@grpc/grpc-js' ]
+16 silly reify mark retired [
+16 silly reify   '/data/node_modules/@grpc/proto-loader',
+16 silly reify   '/data/node_modules/.bin/proto-loader-gen-types'
+16 silly reify ]
+17 silly reify mark retired [ '/data/node_modules/@influxdata/influxdb3-client' ]
+18 silly reify mark retired [ '/data/node_modules/@isaacs/fs-minipass' ]
+19 silly reify mark retired [ '/data/node_modules/@js-sdsl/ordered-map' ]
+20 silly reify mark retired [ '/data/node_modules/@node-red/editor-api' ]
+21 silly reify mark retired [ '/data/node_modules/@node-red/editor-client' ]
+22 silly reify mark retired [ '/data/node_modules/@node-red/nodes' ]
+23 silly reify mark retired [ '/data/node_modules/@node-red/registry' ]
+24 silly reify mark retired [ '/data/node_modules/@node-red/runtime' ]
+25 silly reify mark retired [ '/data/node_modules/@node-red/util' ]
+26 silly reify mark retired [ '/data/node_modules/@node-rs/bcrypt' ]
+27 silly reify mark retired [ '/data/node_modules/@node-rs/bcrypt-linux-x64-musl' ]
+28 silly reify mark retired [ '/data/node_modules/@protobuf-ts/grpc-transport' ]
+29 silly reify mark retired [ '/data/node_modules/@protobuf-ts/grpcweb-transport' ]
+30 silly reify mark retired [ '/data/node_modules/@protobuf-ts/runtime' ]
+31 silly reify mark retired [ '/data/node_modules/@protobuf-ts/runtime-rpc' ]
+32 silly reify mark retired [ '/data/node_modules/@protobufjs/aspromise' ]
+33 silly reify mark retired [ '/data/node_modules/@protobufjs/base64' ]
+34 silly reify mark retired [ '/data/node_modules/@protobufjs/codegen' ]
+35 silly reify mark retired [ '/data/node_modules/@protobufjs/eventemitter' ]
+36 silly reify mark retired [ '/data/node_modules/@protobufjs/fetch' ]
+37 silly reify mark retired [ '/data/node_modules/@protobufjs/float' ]
+38 silly reify mark retired [ '/data/node_modules/@protobufjs/inquire' ]
+39 silly reify mark retired [ '/data/node_modules/@protobufjs/path' ]
+40 silly reify mark retired [ '/data/node_modules/@protobufjs/pool' ]
+41 silly reify mark retired [ '/data/node_modules/@protobufjs/utf8' ]
+42 silly reify mark retired [ '/data/node_modules/@sindresorhus/is' ]
+43 silly reify mark retired [ '/data/node_modules/@swc/helpers' ]
+44 silly reify mark retired [ '/data/node_modules/@szmarczak/http-timer' ]
+45 silly reify mark retired [ '/data/node_modules/@types/command-line-args' ]
+46 silly reify mark retired [ '/data/node_modules/@types/command-line-usage' ]
+47 silly reify mark retired [ '/data/node_modules/@types/http-cache-semantics' ]
+48 silly reify mark retired [ '/data/node_modules/@types/node' ]
+49 silly reify mark retired [ '/data/node_modules/@types/readable-stream' ]
+50 silly reify mark retired [ '/data/node_modules/@types/ws' ]
+51 silly reify mark retired [ '/data/node_modules/abbrev' ]
+52 silly reify mark retired [ '/data/node_modules/abort-controller' ]
+53 silly reify mark retired [ '/data/node_modules/accepts' ]
+54 silly reify mark retired [ '/data/node_modules/acorn', '/data/node_modules/.bin/acorn' ]
+55 silly reify mark retired [ '/data/node_modules/acorn-walk' ]
+56 silly reify mark retired [ '/data/node_modules/agent-base' ]
+57 silly reify mark retired [ '/data/node_modules/ajv' ]
+58 silly reify mark retired [ '/data/node_modules/ansi-colors' ]
+59 silly reify mark retired [ '/data/node_modules/ansi-regex' ]
+60 silly reify mark retired [ '/data/node_modules/ansi-styles' ]
+61 silly reify mark retired [
+61 silly reify   '/data/node_modules/apache-arrow',
+61 silly reify   '/data/node_modules/.bin/arrow2csv'
+61 silly reify ]
+62 silly reify mark retired [ '/data/node_modules/append-field' ]
+63 silly reify mark retired [ '/data/node_modules/argparse' ]
+64 silly reify mark retired [ '/data/node_modules/array-back' ]
+65 silly reify mark retired [ '/data/node_modules/array-flatten' ]
+66 silly reify mark retired [ '/data/node_modules/async-mutex' ]
+67 silly reify mark retired [ '/data/node_modules/asynckit' ]
+68 silly reify mark retired [ '/data/node_modules/axios' ]
+69 silly reify mark retired [ '/data/node_modules/base64-js' ]
+70 silly reify mark retired [ '/data/node_modules/basic-auth' ]
+71 silly reify mark retired [ '/data/node_modules/bcryptjs', '/data/node_modules/.bin/bcrypt' ]
+72 silly reify mark retired [ '/data/node_modules/bl' ]
+73 silly reify mark retired [ '/data/node_modules/body-parser' ]
+74 silly reify mark retired [ '/data/node_modules/boolbase' ]
+75 silly reify mark retired [ '/data/node_modules/buffer' ]
+76 silly reify mark retired [ '/data/node_modules/buffer-from' ]
+77 silly reify mark retired [ '/data/node_modules/busboy' ]
+78 silly reify mark retired [ '/data/node_modules/bytes' ]
+79 silly reify mark retired [ '/data/node_modules/cacheable-lookup' ]
+80 silly reify mark retired [ '/data/node_modules/cacheable-request' ]
+81 silly reify mark retired [ '/data/node_modules/call-bind-apply-helpers' ]
+82 silly reify mark retired [ '/data/node_modules/call-bound' ]
+83 silly reify mark retired [ '/data/node_modules/chalk' ]
+84 silly reify mark retired [ '/data/node_modules/chalk-template' ]
+85 silly reify mark retired [ '/data/node_modules/cheerio' ]
+86 silly reify mark retired [ '/data/node_modules/cheerio-select' ]
+87 silly reify mark retired [ '/data/node_modules/chownr' ]
+88 silly reify mark retired [ '/data/node_modules/cli-table' ]
+89 silly reify mark retired [ '/data/node_modules/cliui' ]
+90 silly reify mark retired [ '/data/node_modules/clone' ]
+91 silly reify mark retired [ '/data/node_modules/color-convert' ]
+92 silly reify mark retired [ '/data/node_modules/color-name' ]
+93 silly reify mark retired [ '/data/node_modules/colors' ]
+94 silly reify mark retired [ '/data/node_modules/combined-stream' ]
+95 silly reify mark retired [ '/data/node_modules/command-line-args' ]
+96 silly reify mark retired [ '/data/node_modules/command-line-usage' ]
+97 silly reify mark retired [ '/data/node_modules/commist' ]
+98 silly reify mark retired [ '/data/node_modules/concat-stream' ]
+99 silly reify mark retired [ '/data/node_modules/content-disposition' ]
+100 silly reify mark retired [ '/data/node_modules/content-type' ]
+101 silly reify mark retired [ '/data/node_modules/cookie' ]
+102 silly reify mark retired [ '/data/node_modules/cookie-parser' ]
+103 silly reify mark retired [ '/data/node_modules/cookie-signature' ]
+104 silly reify mark retired [ '/data/node_modules/cors' ]
+105 silly reify mark retired [ '/data/node_modules/cronosjs' ]
+106 silly reify mark retired [ '/data/node_modules/css-select' ]
+107 silly reify mark retired [ '/data/node_modules/css-what' ]
+108 silly reify mark retired [ '/data/node_modules/debug' ]
+109 silly reify mark retired [ '/data/node_modules/decompress-response' ]
+110 silly reify mark retired [ '/data/node_modules/defer-to-connect' ]
+111 silly reify mark retired [ '/data/node_modules/delayed-stream' ]
+112 silly reify mark retired [ '/data/node_modules/denque' ]
+113 silly reify mark retired [ '/data/node_modules/depd' ]
+114 silly reify mark retired [ '/data/node_modules/destroy' ]
+115 silly reify mark retired [ '/data/node_modules/dom-serializer' ]
+116 silly reify mark retired [ '/data/node_modules/domelementtype' ]
+117 silly reify mark retired [ '/data/node_modules/domhandler' ]
+118 silly reify mark retired [ '/data/node_modules/domutils' ]
+119 silly reify mark retired [ '/data/node_modules/dunder-proto' ]
+120 silly reify mark retired [ '/data/node_modules/ee-first' ]
+121 silly reify mark retired [ '/data/node_modules/emoji-regex' ]
+122 silly reify mark retired [ '/data/node_modules/encodeurl' ]
+123 silly reify mark retired [ '/data/node_modules/enquirer' ]
+124 silly reify mark retired [ '/data/node_modules/entities' ]
+125 silly reify mark retired [ '/data/node_modules/es-define-property' ]
+126 silly reify mark retired [ '/data/node_modules/es-errors' ]
+127 silly reify mark retired [ '/data/node_modules/es-object-atoms' ]
+128 silly reify mark retired [ '/data/node_modules/es-set-tostringtag' ]
+129 silly reify mark retired [ '/data/node_modules/escalade' ]
+130 silly reify mark retired [ '/data/node_modules/escape-html' ]
+131 silly reify mark retired [ '/data/node_modules/etag' ]
+132 silly reify mark retired [ '/data/node_modules/event-target-shim' ]
+133 silly reify mark retired [ '/data/node_modules/events' ]
+134 silly reify mark retired [ '/data/node_modules/express' ]
+135 silly reify mark retired [ '/data/node_modules/express-session' ]
+136 silly reify mark retired [ '/data/node_modules/fast-deep-equal' ]
+137 silly reify mark retired [ '/data/node_modules/fast-unique-numbers' ]
+138 silly reify mark retired [ '/data/node_modules/fast-uri' ]
+139 silly reify mark retired [ '/data/node_modules/finalhandler' ]
+140 silly reify mark retired [ '/data/node_modules/find-replace' ]
+141 silly reify mark retired [ '/data/node_modules/flatbuffers' ]
+142 silly reify mark retired [ '/data/node_modules/follow-redirects' ]
+143 silly reify mark retired [ '/data/node_modules/form-data' ]
+144 silly reify mark retired [ '/data/node_modules/form-data-encoder' ]
+145 silly reify mark retired [ '/data/node_modules/forwarded' ]
+146 silly reify mark retired [ '/data/node_modules/fresh' ]
+147 silly reify mark retired [ '/data/node_modules/fs-extra' ]
+148 silly reify mark retired [ '/data/node_modules/function-bind' ]
+149 silly reify mark retired [ '/data/node_modules/get-caller-file' ]
+150 silly reify mark retired [ '/data/node_modules/get-intrinsic' ]
+151 silly reify mark retired [ '/data/node_modules/get-proto' ]
+152 silly reify mark retired [ '/data/node_modules/get-stream' ]
+153 silly reify mark retired [ '/data/node_modules/gopd' ]
+154 silly reify mark retired [ '/data/node_modules/got' ]
+155 silly reify mark retired [ '/data/node_modules/graceful-fs' ]
+156 silly reify mark retired [ '/data/node_modules/grpc-web' ]
+157 silly reify mark retired [ '/data/node_modules/has-flag' ]
+158 silly reify mark retired [ '/data/node_modules/has-symbols' ]
+159 silly reify mark retired [ '/data/node_modules/has-tostringtag' ]
+160 silly reify mark retired [ '/data/node_modules/hash-sum' ]
+161 silly reify mark retired [ '/data/node_modules/hasown' ]
+162 silly reify mark retired [ '/data/node_modules/help-me' ]
+163 silly reify mark retired [ '/data/node_modules/hpagent' ]
+164 silly reify mark retired [ '/data/node_modules/htmlparser2' ]
+165 silly reify mark retired [ '/data/node_modules/http-cache-semantics' ]
+166 silly reify mark retired [ '/data/node_modules/http-errors' ]
+167 silly reify mark retired [ '/data/node_modules/http2-wrapper' ]
+168 silly reify mark retired [ '/data/node_modules/https-proxy-agent' ]
+169 silly reify mark retired [ '/data/node_modules/i18next' ]
+170 silly reify mark retired [ '/data/node_modules/iconv-lite' ]
+171 silly reify mark retired [ '/data/node_modules/ieee754' ]
+172 silly reify mark retired [ '/data/node_modules/inherits' ]
+173 silly reify mark retired [ '/data/node_modules/ip-address' ]
+174 silly reify mark retired [ '/data/node_modules/ipaddr.js' ]
+175 silly reify mark retired [ '/data/node_modules/is-fullwidth-code-point' ]
+176 silly reify mark retired [ '/data/node_modules/is-utf8' ]
+177 silly reify mark retired [ '/data/node_modules/js-sdsl' ]
+178 silly reify mark retired [ '/data/node_modules/js-yaml', '/data/node_modules/.bin/js-yaml' ]
+179 silly reify mark retired [ '/data/node_modules/json-bignum' ]
+180 silly reify mark retired [ '/data/node_modules/json-buffer' ]
+181 silly reify mark retired [ '/data/node_modules/json-schema-traverse' ]
+182 silly reify mark retired [ '/data/node_modules/json-stringify-safe' ]
+183 silly reify mark retired [ '/data/node_modules/jsonata' ]
+184 silly reify mark retired [ '/data/node_modules/jsonfile' ]
+185 silly reify mark retired [ '/data/node_modules/keyv' ]
+186 silly reify mark retired [ '/data/node_modules/lodash.camelcase' ]
+187 silly reify mark retired [ '/data/node_modules/lodash.clonedeep' ]
+188 silly reify mark retired [ '/data/node_modules/long' ]
+189 silly reify mark retired [ '/data/node_modules/lowercase-keys' ]
+190 silly reify mark retired [ '/data/node_modules/lru-cache' ]
+191 silly reify mark retired [ '/data/node_modules/math-intrinsics' ]
+192 silly reify mark retired [ '/data/node_modules/media-typer' ]
+193 silly reify mark retired [ '/data/node_modules/memorystore' ]
+194 silly reify mark retired [ '/data/node_modules/merge-descriptors' ]
+195 silly reify mark retired [ '/data/node_modules/methods' ]
+196 silly reify mark retired [ '/data/node_modules/mime', '/data/node_modules/.bin/mime' ]
+197 silly reify mark retired [ '/data/node_modules/mime-db' ]
+198 silly reify mark retired [ '/data/node_modules/mime-types' ]
+199 silly reify mark retired [ '/data/node_modules/mimic-response' ]
+200 silly reify mark retired [ '/data/node_modules/minimist' ]
+201 silly reify mark retired [ '/data/node_modules/minipass' ]
+202 silly reify mark retired [ '/data/node_modules/minizlib' ]
+203 silly reify mark retired [ '/data/node_modules/mkdirp', '/data/node_modules/.bin/mkdirp' ]
+204 silly reify mark retired [ '/data/node_modules/moment' ]
+205 silly reify mark retired [ '/data/node_modules/moment-timezone' ]
+206 silly reify mark retired [
+206 silly reify   '/data/node_modules/mqtt',
+206 silly reify   '/data/node_modules/.bin/mqtt',
+206 silly reify   '/data/node_modules/.bin/mqtt_pub',
+206 silly reify   '/data/node_modules/.bin/mqtt_sub'
+206 silly reify ]
+207 silly reify mark retired [ '/data/node_modules/mqtt-packet' ]
+208 silly reify mark retired [ '/data/node_modules/ms' ]
+209 silly reify mark retired [ '/data/node_modules/multer' ]
+210 silly reify mark retired [ '/data/node_modules/mustache', '/data/node_modules/.bin/mustache' ]
+211 silly reify mark retired [ '/data/node_modules/mute-stream' ]
+212 silly reify mark retired [ '/data/node_modules/negotiator' ]
+213 silly reify mark retired [
+213 silly reify   '/data/node_modules/node-red',
+213 silly reify   '/data/node_modules/.bin/node-red',
+213 silly reify   '/data/node_modules/.bin/node-red-pi'
+213 silly reify ]
+214 silly reify mark retired [
+214 silly reify   '/data/node_modules/node-red-admin',
+214 silly reify   '/data/node_modules/.bin/node-red-admin'
+214 silly reify ]
+215 silly reify mark retired [ '/data/node_modules/node-red-contrib-influxdb3' ]
+216 silly reify mark retired [ '/data/node_modules/node-watch' ]
+217 silly reify mark retired [ '/data/node_modules/nopt', '/data/node_modules/.bin/nopt' ]
+218 silly reify mark retired [ '/data/node_modules/normalize-url' ]
+219 silly reify mark retired [ '/data/node_modules/nth-check' ]
+220 silly reify mark retired [ '/data/node_modules/number-allocator' ]
+221 silly reify mark retired [ '/data/node_modules/oauth2orize' ]
+222 silly reify mark retired [ '/data/node_modules/object-assign' ]
+223 silly reify mark retired [ '/data/node_modules/object-inspect' ]
+224 silly reify mark retired [ '/data/node_modules/on-finished' ]
+225 silly reify mark retired [ '/data/node_modules/on-headers' ]
+226 silly reify mark retired [ '/data/node_modules/p-cancelable' ]
+227 silly reify mark retired [ '/data/node_modules/parse5' ]
+228 silly reify mark retired [ '/data/node_modules/parse5-htmlparser2-tree-adapter' ]
+229 silly reify mark retired [ '/data/node_modules/parseurl' ]
+230 silly reify mark retired [ '/data/node_modules/passport' ]
+231 silly reify mark retired [ '/data/node_modules/passport-http-bearer' ]
+232 silly reify mark retired [ '/data/node_modules/passport-oauth2-client-password' ]
+233 silly reify mark retired [ '/data/node_modules/passport-strategy' ]
+234 silly reify mark retired [ '/data/node_modules/path-to-regexp' ]
+235 silly reify mark retired [ '/data/node_modules/pause' ]
+236 silly reify mark retired [ '/data/node_modules/process' ]
+237 silly reify mark retired [ '/data/node_modules/process-nextick-args' ]
+238 silly reify mark retired [ '/data/node_modules/protobufjs' ]
+239 silly reify mark retired [ '/data/node_modules/proxy-addr' ]
+240 silly reify mark retired [ '/data/node_modules/proxy-from-env' ]
+241 silly reify mark retired [ '/data/node_modules/pseudomap' ]
+242 silly reify mark retired [ '/data/node_modules/qs' ]
+243 silly reify mark retired [ '/data/node_modules/quick-lru' ]
+244 silly reify mark retired [ '/data/node_modules/random-bytes' ]
+245 silly reify mark retired [ '/data/node_modules/range-parser' ]
+246 silly reify mark retired [ '/data/node_modules/raw-body' ]
+247 silly reify mark retired [ '/data/node_modules/read' ]
+248 silly reify mark retired [ '/data/node_modules/readable-stream' ]
+249 silly reify mark retired [ '/data/node_modules/reinterval' ]
+250 silly reify mark retired [ '/data/node_modules/require-directory' ]
+251 silly reify mark retired [ '/data/node_modules/require-from-string' ]
+252 silly reify mark retired [ '/data/node_modules/resolve-alpn' ]
+253 silly reify mark retired [ '/data/node_modules/responselike' ]
+254 silly reify mark retired [ '/data/node_modules/rfdc' ]
+255 silly reify mark retired [ '/data/node_modules/safe-buffer' ]
+256 silly reify mark retired [ '/data/node_modules/safer-buffer' ]
+257 silly reify mark retired [ '/data/node_modules/sax' ]
+258 silly reify mark retired [ '/data/node_modules/semver', '/data/node_modules/.bin/semver' ]
+259 silly reify mark retired [ '/data/node_modules/send' ]
+260 silly reify mark retired [ '/data/node_modules/serve-static' ]
+261 silly reify mark retired [ '/data/node_modules/setprototypeof' ]
+262 silly reify mark retired [ '/data/node_modules/side-channel' ]
+263 silly reify mark retired [ '/data/node_modules/side-channel-list' ]
+264 silly reify mark retired [ '/data/node_modules/side-channel-map' ]
+265 silly reify mark retired [ '/data/node_modules/side-channel-weakmap' ]
+266 silly reify mark retired [ '/data/node_modules/smart-buffer' ]
+267 silly reify mark retired [ '/data/node_modules/socks' ]
+268 silly reify mark retired [ '/data/node_modules/split2' ]
+269 silly reify mark retired [ '/data/node_modules/statuses' ]
+270 silly reify mark retired [ '/data/node_modules/streamsearch' ]
+271 silly reify mark retired [ '/data/node_modules/string_decoder' ]
+272 silly reify mark retired [ '/data/node_modules/string-width' ]
+273 silly reify mark retired [ '/data/node_modules/strip-ansi' ]
+274 silly reify mark retired [ '/data/node_modules/supports-color' ]
+275 silly reify mark retired [ '/data/node_modules/table-layout' ]
+276 silly reify mark retired [ '/data/node_modules/tar' ]
+277 silly reify mark retired [ '/data/node_modules/tldts', '/data/node_modules/.bin/tldts' ]
+278 silly reify mark retired [ '/data/node_modules/tldts-core' ]
+279 silly reify mark retired [ '/data/node_modules/toidentifier' ]
+280 silly reify mark retired [ '/data/node_modules/tough-cookie' ]
+281 silly reify mark retired [ '/data/node_modules/tslib' ]
+282 silly reify mark retired [ '/data/node_modules/type-is' ]
+283 silly reify mark retired [ '/data/node_modules/typedarray' ]
+284 silly reify mark retired [ '/data/node_modules/typical' ]
+285 silly reify mark retired [ '/data/node_modules/uglify-js', '/data/node_modules/.bin/uglifyjs' ]
+286 silly reify mark retired [ '/data/node_modules/uid-safe' ]
+287 silly reify mark retired [ '/data/node_modules/uid2' ]
+288 silly reify mark retired [ '/data/node_modules/undici-types' ]
+289 silly reify mark retired [ '/data/node_modules/universalify' ]
+290 silly reify mark retired [ '/data/node_modules/unpipe' ]
+291 silly reify mark retired [ '/data/node_modules/util-deprecate' ]
+292 silly reify mark retired [ '/data/node_modules/utils-merge' ]
+293 silly reify mark retired [ '/data/node_modules/uuid', '/data/node_modules/.bin/uuid' ]
+294 silly reify mark retired [ '/data/node_modules/vary' ]
+295 silly reify mark retired [ '/data/node_modules/wordwrapjs' ]
+296 silly reify mark retired [ '/data/node_modules/worker-timers' ]
+297 silly reify mark retired [ '/data/node_modules/worker-timers-broker' ]
+298 silly reify mark retired [ '/data/node_modules/worker-timers-worker' ]
+299 silly reify mark retired [ '/data/node_modules/wrap-ansi' ]
+300 silly reify mark retired [ '/data/node_modules/ws' ]
+301 silly reify mark retired [ '/data/node_modules/xml2js' ]
+302 silly reify mark retired [ '/data/node_modules/xmlbuilder' ]
+303 silly reify mark retired [ '/data/node_modules/xtend' ]
+304 silly reify mark retired [ '/data/node_modules/y18n' ]
+305 silly reify mark retired [ '/data/node_modules/yallist' ]
+306 silly reify mark retired [ '/data/node_modules/yargs' ]
+307 silly reify mark retired [ '/data/node_modules/yargs-parser' ]
+308 silly reify moves {
+308 silly reify   '/data/node_modules/@babel/runtime': '/data/node_modules/@babel/.runtime-OtcWIx9I',
+308 silly reify   '/data/node_modules/@grpc/grpc-js': '/data/node_modules/@grpc/.grpc-js-jgxNoFbY',
+308 silly reify   '/data/node_modules/@grpc/proto-loader': '/data/node_modules/@grpc/.proto-loader-8vbTwyUk',
+308 silly reify   '/data/node_modules/.bin/proto-loader-gen-types': '/data/node_modules/.bin/.proto-loader-gen-types-rmJdGtB6',
+308 silly reify   '/data/node_modules/@influxdata/influxdb3-client': '/data/node_modules/@influxdata/.influxdb3-client-GusvFf0I',
+308 silly reify   '/data/node_modules/@isaacs/fs-minipass': '/data/node_modules/@isaacs/.fs-minipass-rSiJn35G',
+308 silly reify   '/data/node_modules/@js-sdsl/ordered-map': '/data/node_modules/@js-sdsl/.ordered-map-2lJo1uoJ',
+308 silly reify   '/data/node_modules/@node-red/editor-api': '/data/node_modules/@node-red/.editor-api-u341Iv2W',
+308 silly reify   '/data/node_modules/@node-red/editor-client': '/data/node_modules/@node-red/.editor-client-PBboMqjn',
+308 silly reify   '/data/node_modules/@node-red/nodes': '/data/node_modules/@node-red/.nodes-nCxxfntG',
+308 silly reify   '/data/node_modules/@node-red/registry': '/data/node_modules/@node-red/.registry-24DL9FTj',
+308 silly reify   '/data/node_modules/@node-red/runtime': '/data/node_modules/@node-red/.runtime-r6xVYitN',
+308 silly reify   '/data/node_modules/@node-red/util': '/data/node_modules/@node-red/.util-vA8CeN7R',
+308 silly reify   '/data/node_modules/@node-rs/bcrypt': '/data/node_modules/@node-rs/.bcrypt-LZb6jfNg',
+308 silly reify   '/data/node_modules/@node-rs/bcrypt-linux-x64-musl': '/data/node_modules/@node-rs/.bcrypt-linux-x64-musl-fvS5166e',
+308 silly reify   '/data/node_modules/@protobuf-ts/grpc-transport': '/data/node_modules/@protobuf-ts/.grpc-transport-Ky0WL1Dp',
+308 silly reify   '/data/node_modules/@protobuf-ts/grpcweb-transport': '/data/node_modules/@protobuf-ts/.grpcweb-transport-DYqonnlv',
+308 silly reify   '/data/node_modules/@protobuf-ts/runtime': '/data/node_modules/@protobuf-ts/.runtime-63GRSuMc',
+308 silly reify   '/data/node_modules/@protobuf-ts/runtime-rpc': '/data/node_modules/@protobuf-ts/.runtime-rpc-uwgiHfC3',
+308 silly reify   '/data/node_modules/@protobufjs/aspromise': '/data/node_modules/@protobufjs/.aspromise-evNljqIp',
+308 silly reify   '/data/node_modules/@protobufjs/base64': '/data/node_modules/@protobufjs/.base64-l4JLjOKB',
+308 silly reify   '/data/node_modules/@protobufjs/codegen': '/data/node_modules/@protobufjs/.codegen-RmaKLKig',
+308 silly reify   '/data/node_modules/@protobufjs/eventemitter': '/data/node_modules/@protobufjs/.eventemitter-qvmyvzv1',
+308 silly reify   '/data/node_modules/@protobufjs/fetch': '/data/node_modules/@protobufjs/.fetch-n3ZnFNI5',
+308 silly reify   '/data/node_modules/@protobufjs/float': '/data/node_modules/@protobufjs/.float-hCfY5J1c',
+308 silly reify   '/data/node_modules/@protobufjs/inquire': '/data/node_modules/@protobufjs/.inquire-5g2nX2AR',
+308 silly reify   '/data/node_modules/@protobufjs/path': '/data/node_modules/@protobufjs/.path-giKGsS0n',
+308 silly reify   '/data/node_modules/@protobufjs/pool': '/data/node_modules/@protobufjs/.pool-joeTRkXc',
+308 silly reify   '/data/node_modules/@protobufjs/utf8': '/data/node_modules/@protobufjs/.utf8-YOZY46p3',
+308 silly reify   '/data/node_modules/@sindresorhus/is': '/data/node_modules/@sindresorhus/.is-8vB1fcFH',
+308 silly reify   '/data/node_modules/@swc/helpers': '/data/node_modules/@swc/.helpers-UDlT9DaT',
+308 silly reify   '/data/node_modules/@szmarczak/http-timer': '/data/node_modules/@szmarczak/.http-timer-SWGoZNd5',
+308 silly reify   '/data/node_modules/@types/command-line-args': '/data/node_modules/@types/.command-line-args-JijqPhba',
+308 silly reify   '/data/node_modules/@types/command-line-usage': '/data/node_modules/@types/.command-line-usage-KA6nprvT',
+308 silly reify   '/data/node_modules/@types/http-cache-semantics': '/data/node_modules/@types/.http-cache-semantics-04qy3fUN',
+308 silly reify   '/data/node_modules/@types/node': '/data/node_modules/@types/.node-hhfaj4BM',
+308 silly reify   '/data/node_modules/@types/readable-stream': '/data/node_modules/@types/.readable-stream-pFe7xTZW',
+308 silly reify   '/data/node_modules/@types/ws': '/data/node_modules/@types/.ws-WuDt5K4W',
+308 silly reify   '/data/node_modules/abbrev': '/data/node_modules/.abbrev-lw8Uxh8e',
+308 silly reify   '/data/node_modules/abort-controller': '/data/node_modules/.abort-controller-xHJOUqLD',
+308 silly reify   '/data/node_modules/accepts': '/data/node_modules/.accepts-wBc4iRst',
+308 silly reify   '/data/node_modules/acorn': '/data/node_modules/.acorn-cD9ZHKC5',
+308 silly reify   '/data/node_modules/.bin/acorn': '/data/node_modules/.bin/.acorn-IivZOz2L',
+308 silly reify   '/data/node_modules/acorn-walk': '/data/node_modules/.acorn-walk-ANFhhcZd',
+308 silly reify   '/data/node_modules/agent-base': '/data/node_modules/.agent-base-YVqTSI8f',
+308 silly reify   '/data/node_modules/ajv': '/data/node_modules/.ajv-jzyQZzDM',
+308 silly reify   '/data/node_modules/ansi-colors': '/data/node_modules/.ansi-colors-pRV2I9YF',
+308 silly reify   '/data/node_modules/ansi-regex': '/data/node_modules/.ansi-regex-UnXQL7ut',
+308 silly reify   '/data/node_modules/ansi-styles': '/data/node_modules/.ansi-styles-2kNSBsZO',
+308 silly reify   '/data/node_modules/apache-arrow': '/data/node_modules/.apache-arrow-dQR2qaDz',
+308 silly reify   '/data/node_modules/.bin/arrow2csv': '/data/node_modules/.bin/.arrow2csv-hndH6gCa',
+308 silly reify   '/data/node_modules/append-field': '/data/node_modules/.append-field-msWLvZys',
+308 silly reify   '/data/node_modules/argparse': '/data/node_modules/.argparse-Lg025Jrn',
+308 silly reify   '/data/node_modules/array-back': '/data/node_modules/.array-back-LfFRjbAX',
+308 silly reify   '/data/node_modules/array-flatten': '/data/node_modules/.array-flatten-jRT3Ov0V',
+308 silly reify   '/data/node_modules/async-mutex': '/data/node_modules/.async-mutex-MMhEwngq',
+308 silly reify   '/data/node_modules/asynckit': '/data/node_modules/.asynckit-fWfEfcP5',
+308 silly reify   '/data/node_modules/axios': '/data/node_modules/.axios-zQJ0VzMj',
+308 silly reify   '/data/node_modules/base64-js': '/data/node_modules/.base64-js-fM7Z0tn1',
+308 silly reify   '/data/node_modules/basic-auth': '/data/node_modules/.basic-auth-tvYddoc6',
+308 silly reify   '/data/node_modules/bcryptjs': '/data/node_modules/.bcryptjs-meI0ieju',
+308 silly reify   '/data/node_modules/.bin/bcrypt': '/data/node_modules/.bin/.bcrypt-Srljxzce',
+308 silly reify   '/data/node_modules/bl': '/data/node_modules/.bl-PfU8Qu11',
+308 silly reify   '/data/node_modules/body-parser': '/data/node_modules/.body-parser-1dal0C7Q',
+308 silly reify   '/data/node_modules/boolbase': '/data/node_modules/.boolbase-AWAXtpzZ',
+308 silly reify   '/data/node_modules/buffer': '/data/node_modules/.buffer-PnI8qWnd',
+308 silly reify   '/data/node_modules/buffer-from': '/data/node_modules/.buffer-from-IwFPuzJz',
+308 silly reify   '/data/node_modules/busboy': '/data/node_modules/.busboy-uGC4v2gB',
+308 silly reify   '/data/node_modules/bytes': '/data/node_modules/.bytes-M6S4GHrH',
+308 silly reify   '/data/node_modules/cacheable-lookup': '/data/node_modules/.cacheable-lookup-Go4Hb6Ta',
+308 silly reify   '/data/node_modules/cacheable-request': '/data/node_modules/.cacheable-request-G7QxEDu4',
+308 silly reify   '/data/node_modules/call-bind-apply-helpers': '/data/node_modules/.call-bind-apply-helpers-tgniXrFt',
+308 silly reify   '/data/node_modules/call-bound': '/data/node_modules/.call-bound-9wgF2ur3',
+308 silly reify   '/data/node_modules/chalk': '/data/node_modules/.chalk-8cPeskGb',
+308 silly reify   '/data/node_modules/chalk-template': '/data/node_modules/.chalk-template-kozCCCtQ',
+308 silly reify   '/data/node_modules/cheerio': '/data/node_modules/.cheerio-xHJvByxd',
+308 silly reify   '/data/node_modules/cheerio-select': '/data/node_modules/.cheerio-select-FySPZT1K',
+308 silly reify   '/data/node_modules/chownr': '/data/node_modules/.chownr-07v3qbUi',
+308 silly reify   '/data/node_modules/cli-table': '/data/node_modules/.cli-table-B1B597es',
+308 silly reify   '/data/node_modules/cliui': '/data/node_modules/.cliui-yxzVXKWS',
+308 silly reify   '/data/node_modules/clone': '/data/node_modules/.clone-eFAFUQfl',
+308 silly reify   '/data/node_modules/color-convert': '/data/node_modules/.color-convert-CyDcREMC',
+308 silly reify   '/data/node_modules/color-name': '/data/node_modules/.color-name-VkBrgzKr',
+308 silly reify   '/data/node_modules/colors': '/data/node_modules/.colors-WW5MPfNG',
+308 silly reify   '/data/node_modules/combined-stream': '/data/node_modules/.combined-stream-0zmoVf8j',
+308 silly reify   '/data/node_modules/command-line-args': '/data/node_modules/.command-line-args-cOcpuStK',
+308 silly reify   '/data/node_modules/command-line-usage': '/data/node_modules/.command-line-usage-8hepXyRC',
+308 silly reify   '/data/node_modules/commist': '/data/node_modules/.commist-AQIXAbW0',
+308 silly reify   '/data/node_modules/concat-stream': '/data/node_modules/.concat-stream-4mh2UBFU',
+308 silly reify   '/data/node_modules/content-disposition': '/data/node_modules/.content-disposition-cjaFwGrN',
+308 silly reify   '/data/node_modules/content-type': '/data/node_modules/.content-type-Z4IPiXBU',
+308 silly reify   '/data/node_modules/cookie': '/data/node_modules/.cookie-w3IRwdDP',
+308 silly reify   '/data/node_modules/cookie-parser': '/data/node_modules/.cookie-parser-WSlplMiD',
+308 silly reify   '/data/node_modules/cookie-signature': '/data/node_modules/.cookie-signature-6Ic0u8tq',
+308 silly reify   '/data/node_modules/cors': '/data/node_modules/.cors-e19gZQ79',
+308 silly reify   '/data/node_modules/cronosjs': '/data/node_modules/.cronosjs-TFp20zWi',
+308 silly reify   '/data/node_modules/css-select': '/data/node_modules/.css-select-51LatOFy',
+308 silly reify   '/data/node_modules/css-what': '/data/node_modules/.css-what-7TE86Unh',
+308 silly reify   '/data/node_modules/debug': '/data/node_modules/.debug-oMLg6EQG',
+308 silly reify   '/data/node_modules/decompress-response': '/data/node_modules/.decompress-response-DOEkGFmN',
+308 silly reify   '/data/node_modules/defer-to-connect': '/data/node_modules/.defer-to-connect-IfrGh2ME',
+308 silly reify   '/data/node_modules/delayed-stream': '/data/node_modules/.delayed-stream-RwPyxr6p',
+308 silly reify   '/data/node_modules/denque': '/data/node_modules/.denque-NvQCv7Lr',
+308 silly reify   '/data/node_modules/depd': '/data/node_modules/.depd-zkDgBuSy',
+308 silly reify   '/data/node_modules/destroy': '/data/node_modules/.destroy-DaaHXRIJ',
+308 silly reify   '/data/node_modules/dom-serializer': '/data/node_modules/.dom-serializer-bAbxsSyG',
+308 silly reify   '/data/node_modules/domelementtype': '/data/node_modules/.domelementtype-fJETCDkc',
+308 silly reify   '/data/node_modules/domhandler': '/data/node_modules/.domhandler-x1Ot3gND',
+308 silly reify   '/data/node_modules/domutils': '/data/node_modules/.domutils-yxIO2HWh',
+308 silly reify   '/data/node_modules/dunder-proto': '/data/node_modules/.dunder-proto-Q8sTm0ki',
+308 silly reify   '/data/node_modules/ee-first': '/data/node_modules/.ee-first-aF2jQpGN',
+308 silly reify   '/data/node_modules/emoji-regex': '/data/node_modules/.emoji-regex-3DE4Hvsb',
+308 silly reify   '/data/node_modules/encodeurl': '/data/node_modules/.encodeurl-TqVuQPlc',
+308 silly reify   '/data/node_modules/enquirer': '/data/node_modules/.enquirer-toE4YsJ5',
+308 silly reify   '/data/node_modules/entities': '/data/node_modules/.entities-3aUmZoHF',
+308 silly reify   '/data/node_modules/es-define-property': '/data/node_modules/.es-define-property-IEVHdp4Z',
+308 silly reify   '/data/node_modules/es-errors': '/data/node_modules/.es-errors-2sMHs2CU',
+308 silly reify   '/data/node_modules/es-object-atoms': '/data/node_modules/.es-object-atoms-CvCWAMFj',
+308 silly reify   '/data/node_modules/es-set-tostringtag': '/data/node_modules/.es-set-tostringtag-9MaL3Dve',
+308 silly reify   '/data/node_modules/escalade': '/data/node_modules/.escalade-c0bvgGn7',
+308 silly reify   '/data/node_modules/escape-html': '/data/node_modules/.escape-html-bkh4Mzs5',
+308 silly reify   '/data/node_modules/etag': '/data/node_modules/.etag-8npKUd2v',
+308 silly reify   '/data/node_modules/event-target-shim': '/data/node_modules/.event-target-shim-Ysk4WI0n',
+308 silly reify   '/data/node_modules/events': '/data/node_modules/.events-CjKIuhIi',
+308 silly reify   '/data/node_modules/express': '/data/node_modules/.express-RyDi9jNn',
+308 silly reify   '/data/node_modules/express-session': '/data/node_modules/.express-session-0gFtHMfa',
+308 silly reify   '/data/node_modules/fast-deep-equal': '/data/node_modules/.fast-deep-equal-zliBd0dy',
+308 silly reify   '/data/node_modules/fast-unique-numbers': '/data/node_modules/.fast-unique-numbers-nSKnRtAL',
+308 silly reify   '/data/node_modules/fast-uri': '/data/node_modules/.fast-uri-NDzzCjcb',
+308 silly reify   '/data/node_modules/finalhandler': '/data/node_modules/.finalhandler-yKd9FddX',
+308 silly reify   '/data/node_modules/find-replace': '/data/node_modules/.find-replace-sWC5F3vN',
+308 silly reify   '/data/node_modules/flatbuffers': '/data/node_modules/.flatbuffers-TDRTk9y9',
+308 silly reify   '/data/node_modules/follow-redirects': '/data/node_modules/.follow-redirects-A0Z0RHjx',
+308 silly reify   '/data/node_modules/form-data': '/data/node_modules/.form-data-VxlkrdGS',
+308 silly reify   '/data/node_modules/form-data-encoder': '/data/node_modules/.form-data-encoder-fEJPkEyQ',
+308 silly reify   '/data/node_modules/forwarded': '/data/node_modules/.forwarded-Ou3CwnRK',
+308 silly reify   '/data/node_modules/fresh': '/data/node_modules/.fresh-RJOrLJey',
+308 silly reify   '/data/node_modules/fs-extra': '/data/node_modules/.fs-extra-tBOSboDO',
+308 silly reify   '/data/node_modules/function-bind': '/data/node_modules/.function-bind-8LMoDvai',
+308 silly reify   '/data/node_modules/get-caller-file': '/data/node_modules/.get-caller-file-twepYwfK',
+308 silly reify   '/data/node_modules/get-intrinsic': '/data/node_modules/.get-intrinsic-y5kFVvYI',
+308 silly reify   '/data/node_modules/get-proto': '/data/node_modules/.get-proto-l2byuRli',
+308 silly reify   '/data/node_modules/get-stream': '/data/node_modules/.get-stream-C1AndzjS',
+308 silly reify   '/data/node_modules/gopd': '/data/node_modules/.gopd-mT5X6yfP',
+308 silly reify   '/data/node_modules/got': '/data/node_modules/.got-GqJSN80y',
+308 silly reify   '/data/node_modules/graceful-fs': '/data/node_modules/.graceful-fs-k0znLUlP',
+308 silly reify   '/data/node_modules/grpc-web': '/data/node_modules/.grpc-web-gvVid5Xr',
+308 silly reify   '/data/node_modules/has-flag': '/data/node_modules/.has-flag-LwuWXmeE',
+308 silly reify   '/data/node_modules/has-symbols': '/data/node_modules/.has-symbols-6o5YgQnL',
+308 silly reify   '/data/node_modules/has-tostringtag': '/data/node_modules/.has-tostringtag-udI1voPK',
+308 silly reify   '/data/node_modules/hash-sum': '/data/node_modules/.hash-sum-4QTyMEDg',
+308 silly reify   '/data/node_modules/hasown': '/data/node_modules/.hasown-7vUUDMas',
+308 silly reify   '/data/node_modules/help-me': '/data/node_modules/.help-me-KhY5asRU',
+308 silly reify   '/data/node_modules/hpagent': '/data/node_modules/.hpagent-1eDtRTcg',
+308 silly reify   '/data/node_modules/htmlparser2': '/data/node_modules/.htmlparser2-Dsd1fOZ8',
+308 silly reify   '/data/node_modules/http-cache-semantics': '/data/node_modules/.http-cache-semantics-sEu4cdoT',
+308 silly reify   '/data/node_modules/http-errors': '/data/node_modules/.http-errors-bq0rSNtB',
+308 silly reify   '/data/node_modules/http2-wrapper': '/data/node_modules/.http2-wrapper-CTNvmbAQ',
+308 silly reify   '/data/node_modules/https-proxy-agent': '/data/node_modules/.https-proxy-agent-BrVHzWxz',
+308 silly reify   '/data/node_modules/i18next': '/data/node_modules/.i18next-orNW4HQm',
+308 silly reify   '/data/node_modules/iconv-lite': '/data/node_modules/.iconv-lite-MMpGM8zk',
+308 silly reify   '/data/node_modules/ieee754': '/data/node_modules/.ieee754-LaYQfJUx',
+308 silly reify   '/data/node_modules/inherits': '/data/node_modules/.inherits-IFktovJP',
+308 silly reify   '/data/node_modules/ip-address': '/data/node_modules/.ip-address-W894yrwn',
+308 silly reify   '/data/node_modules/ipaddr.js': '/data/node_modules/.ipaddr.js-J2gGYEs7',
+308 silly reify   '/data/node_modules/is-fullwidth-code-point': '/data/node_modules/.is-fullwidth-code-point-msBfcTjH',
+308 silly reify   '/data/node_modules/is-utf8': '/data/node_modules/.is-utf8-8zIG6v0B',
+308 silly reify   '/data/node_modules/js-sdsl': '/data/node_modules/.js-sdsl-kQ6sc7e2',
+308 silly reify   '/data/node_modules/js-yaml': '/data/node_modules/.js-yaml-GFYzaPjW',
+308 silly reify   '/data/node_modules/.bin/js-yaml': '/data/node_modules/.bin/.js-yaml-eKf6QVkS',
+308 silly reify   '/data/node_modules/json-bignum': '/data/node_modules/.json-bignum-1BlkQodO',
+308 silly reify   '/data/node_modules/json-buffer': '/data/node_modules/.json-buffer-S24dWI9H',
+308 silly reify   '/data/node_modules/json-schema-traverse': '/data/node_modules/.json-schema-traverse-zMJEzWC6',
+308 silly reify   '/data/node_modules/json-stringify-safe': '/data/node_modules/.json-stringify-safe-JGxUyLWG',
+308 silly reify   '/data/node_modules/jsonata': '/data/node_modules/.jsonata-9XaNxVEk',
+308 silly reify   '/data/node_modules/jsonfile': '/data/node_modules/.jsonfile-P1qbuIOJ',
+308 silly reify   '/data/node_modules/keyv': '/data/node_modules/.keyv-qNUT7VS1',
+308 silly reify   '/data/node_modules/lodash.camelcase': '/data/node_modules/.lodash.camelcase-58Tawdmr',
+308 silly reify   '/data/node_modules/lodash.clonedeep': '/data/node_modules/.lodash.clonedeep-M8HJNMAU',
+308 silly reify   '/data/node_modules/long': '/data/node_modules/.long-OYGEJ42K',
+308 silly reify   '/data/node_modules/lowercase-keys': '/data/node_modules/.lowercase-keys-JBRtgrux',
+308 silly reify   '/data/node_modules/lru-cache': '/data/node_modules/.lru-cache-WRlPNktf',
+308 silly reify   '/data/node_modules/math-intrinsics': '/data/node_modules/.math-intrinsics-fi0YAEMp',
+308 silly reify   '/data/node_modules/media-typer': '/data/node_modules/.media-typer-6hsDClwy',
+308 silly reify   '/data/node_modules/memorystore': '/data/node_modules/.memorystore-yCfGFr9R',
+308 silly reify   '/data/node_modules/merge-descriptors': '/data/node_modules/.merge-descriptors-NoMuszI0',
+308 silly reify   '/data/node_modules/methods': '/data/node_modules/.methods-wJV5EsXa',
+308 silly reify   '/data/node_modules/mime': '/data/node_modules/.mime-8INyOFlQ',
+308 silly reify   '/data/node_modules/.bin/mime': '/data/node_modules/.bin/.mime-LWvk3NlW',
+308 silly reify   '/data/node_modules/mime-db': '/data/node_modules/.mime-db-Bc7q22S9',
+308 silly reify   '/data/node_modules/mime-types': '/data/node_modules/.mime-types-Cid6PBHG',
+308 silly reify   '/data/node_modules/mimic-response': '/data/node_modules/.mimic-response-XbIS6igx',
+308 silly reify   '/data/node_modules/minimist': '/data/node_modules/.minimist-DTtF8i0S',
+308 silly reify   '/data/node_modules/minipass': '/data/node_modules/.minipass-FwuRyaDr',
+308 silly reify   '/data/node_modules/minizlib': '/data/node_modules/.minizlib-TP11BXom',
+308 silly reify   '/data/node_modules/mkdirp': '/data/node_modules/.mkdirp-kfx2waep',
+308 silly reify   '/data/node_modules/.bin/mkdirp': '/data/node_modules/.bin/.mkdirp-VJGUnSum',
+308 silly reify   '/data/node_modules/moment': '/data/node_modules/.moment-HMXFnPrn',
+308 silly reify   '/data/node_modules/moment-timezone': '/data/node_modules/.moment-timezone-l5Xmn3kI',
+308 silly reify   '/data/node_modules/mqtt': '/data/node_modules/.mqtt-Fvk6pBRL',
+308 silly reify   '/data/node_modules/.bin/mqtt': '/data/node_modules/.bin/.mqtt-956V6Mdl',
+308 silly reify   '/data/node_modules/.bin/mqtt_pub': '/data/node_modules/.bin/.mqtt_pub-dY0oo1ub',
+308 silly reify   '/data/node_modules/.bin/mqtt_sub': '/data/node_modules/.bin/.mqtt_sub-RELOPLmq',
+308 silly reify   '/data/node_modules/mqtt-packet': '/data/node_modules/.mqtt-packet-pZrSytCi',
+308 silly reify   '/data/node_modules/ms': '/data/node_modules/.ms-g1irmAFT',
+308 silly reify   '/data/node_modules/multer': '/data/node_modules/.multer-iQeXrk10',
+308 silly reify   '/data/node_modules/mustache': '/data/node_modules/.mustache-ROQ2oY93',
+308 silly reify   '/data/node_modules/.bin/mustache': '/data/node_modules/.bin/.mustache-TTkgdA98',
+308 silly reify   '/data/node_modules/mute-stream': '/data/node_modules/.mute-stream-rNCevO1V',
+308 silly reify   '/data/node_modules/negotiator': '/data/node_modules/.negotiator-k7G8Mi8G',
+308 silly reify   '/data/node_modules/node-red': '/data/node_modules/.node-red-tBRFU8vV',
+308 silly reify   '/data/node_modules/.bin/node-red': '/data/node_modules/.bin/.node-red-TR0Lraho',
+308 silly reify   '/data/node_modules/.bin/node-red-pi': '/data/node_modules/.bin/.node-red-pi-YG8zQc3k',
+308 silly reify   '/data/node_modules/node-red-admin': '/data/node_modules/.node-red-admin-j6G69eQd',
+308 silly reify   '/data/node_modules/.bin/node-red-admin': '/data/node_modules/.bin/.node-red-admin-OVWdezAY',
+308 silly reify   '/data/node_modules/node-red-contrib-influxdb3': '/data/node_modules/.node-red-contrib-influxdb3-mvYh96R8',
+308 silly reify   '/data/node_modules/node-watch': '/data/node_modules/.node-watch-PQDMkvID',
+308 silly reify   '/data/node_modules/nopt': '/data/node_modules/.nopt-qTKdRUTV',
+308 silly reify   '/data/node_modules/.bin/nopt': '/data/node_modules/.bin/.nopt-2Ykus5X1',
+308 silly reify   '/data/node_modules/normalize-url': '/data/node_modules/.normalize-url-ILPnPYBN',
+308 silly reify   '/data/node_modules/nth-check': '/data/node_modules/.nth-check-8AyZ3iod',
+308 silly reify   '/data/node_modules/number-allocator': '/data/node_modules/.number-allocator-qgLYIMGT',
+308 silly reify   '/data/node_modules/oauth2orize': '/data/node_modules/.oauth2orize-sV2x8QBa',
+308 silly reify   '/data/node_modules/object-assign': '/data/node_modules/.object-assign-NdxoQHnr',
+308 silly reify   '/data/node_modules/object-inspect': '/data/node_modules/.object-inspect-geCx57bY',
+308 silly reify   '/data/node_modules/on-finished': '/data/node_modules/.on-finished-mlalqELa',
+308 silly reify   '/data/node_modules/on-headers': '/data/node_modules/.on-headers-RRm6SgPY',
+308 silly reify   '/data/node_modules/p-cancelable': '/data/node_modules/.p-cancelable-GNDSWRc6',
+308 silly reify   '/data/node_modules/parse5': '/data/node_modules/.parse5-NCVczR81',
+308 silly reify   '/data/node_modules/parse5-htmlparser2-tree-adapter': '/data/node_modules/.parse5-htmlparser2-tree-adapter-xlufE5fN',
+308 silly reify   '/data/node_modules/parseurl': '/data/node_modules/.parseurl-GvgWE43y',
+308 silly reify   '/data/node_modules/passport': '/data/node_modules/.passport-ky2VxOaI',
+308 silly reify   '/data/node_modules/passport-http-bearer': '/data/node_modules/.passport-http-bearer-XrgLyIJP',
+308 silly reify   '/data/node_modules/passport-oauth2-client-password': '/data/node_modules/.passport-oauth2-client-password-v3D1cYlJ',
+308 silly reify   '/data/node_modules/passport-strategy': '/data/node_modules/.passport-strategy-U5kGlv1j',
+308 silly reify   '/data/node_modules/path-to-regexp': '/data/node_modules/.path-to-regexp-EnAnEo98',
+308 silly reify   '/data/node_modules/pause': '/data/node_modules/.pause-KhaXa6kK',
+308 silly reify   '/data/node_modules/process': '/data/node_modules/.process-Rovb6s7k',
+308 silly reify   '/data/node_modules/process-nextick-args': '/data/node_modules/.process-nextick-args-nOZd1AjK',
+308 silly reify   '/data/node_modules/protobufjs': '/data/node_modules/.protobufjs-4bBZQm2F',
+308 silly reify   '/data/node_modules/proxy-addr': '/data/node_modules/.proxy-addr-afPAeVfK',
+308 silly reify   '/data/node_modules/proxy-from-env': '/data/node_modules/.proxy-from-env-QIsPg7Bq',
+308 silly reify   '/data/node_modules/pseudomap': '/data/node_modules/.pseudomap-xUNLY9Bk',
+308 silly reify   '/data/node_modules/qs': '/data/node_modules/.qs-t2ewpGYR',
+308 silly reify   '/data/node_modules/quick-lru': '/data/node_modules/.quick-lru-k6k6ibd1',
+308 silly reify   '/data/node_modules/random-bytes': '/data/node_modules/.random-bytes-ga8t7kRo',
+308 silly reify   '/data/node_modules/range-parser': '/data/node_modules/.range-parser-aUXfT6TX',
+308 silly reify   '/data/node_modules/raw-body': '/data/node_modules/.raw-body-jcg4Dah6',
+308 silly reify   '/data/node_modules/read': '/data/node_modules/.read-RUMPAKIL',
+308 silly reify   '/data/node_modules/readable-stream': '/data/node_modules/.readable-stream-VXKeHCl7',
+308 silly reify   '/data/node_modules/reinterval': '/data/node_modules/.reinterval-7qMmPxox',
+308 silly reify   '/data/node_modules/require-directory': '/data/node_modules/.require-directory-gvzRtPaS',
+308 silly reify   '/data/node_modules/require-from-string': '/data/node_modules/.require-from-string-zPskbU6J',
+308 silly reify   '/data/node_modules/resolve-alpn': '/data/node_modules/.resolve-alpn-Nzc82mcq',
+308 silly reify   '/data/node_modules/responselike': '/data/node_modules/.responselike-gWr5vdYi',
+308 silly reify   '/data/node_modules/rfdc': '/data/node_modules/.rfdc-fX7Y2ztM',
+308 silly reify   '/data/node_modules/safe-buffer': '/data/node_modules/.safe-buffer-RhdIW9jy',
+308 silly reify   '/data/node_modules/safer-buffer': '/data/node_modules/.safer-buffer-aAdgwKtH',
+308 silly reify   '/data/node_modules/sax': '/data/node_modules/.sax-qwBQxMBs',
+308 silly reify   '/data/node_modules/semver': '/data/node_modules/.semver-yb9qAHPh',
+308 silly reify   '/data/node_modules/.bin/semver': '/data/node_modules/.bin/.semver-A9Nz3QEQ',
+308 silly reify   '/data/node_modules/send': '/data/node_modules/.send-kLk4ic9X',
+308 silly reify   '/data/node_modules/serve-static': '/data/node_modules/.serve-static-e5j26kZG',
+308 silly reify   '/data/node_modules/setprototypeof': '/data/node_modules/.setprototypeof-AMKn7p8t',
+308 silly reify   '/data/node_modules/side-channel': '/data/node_modules/.side-channel-UuWWjaWY',
+308 silly reify   '/data/node_modules/side-channel-list': '/data/node_modules/.side-channel-list-Xvl0I2r0',
+308 silly reify   '/data/node_modules/side-channel-map': '/data/node_modules/.side-channel-map-0ahIv0ql',
+308 silly reify   '/data/node_modules/side-channel-weakmap': '/data/node_modules/.side-channel-weakmap-CWavPK5F',
+308 silly reify   '/data/node_modules/smart-buffer': '/data/node_modules/.smart-buffer-EWy5WmvE',
+308 silly reify   '/data/node_modules/socks': '/data/node_modules/.socks-9ShnZhLT',
+308 silly reify   '/data/node_modules/split2': '/data/node_modules/.split2-YyIajAst',
+308 silly reify   '/data/node_modules/statuses': '/data/node_modules/.statuses-LMf9VOPu',
+308 silly reify   '/data/node_modules/streamsearch': '/data/node_modules/.streamsearch-2NxRcSE4',
+308 silly reify   '/data/node_modules/string_decoder': '/data/node_modules/.string_decoder-3xV3GvlK',
+308 silly reify   '/data/node_modules/string-width': '/data/node_modules/.string-width-0WgxdXS3',
+308 silly reify   '/data/node_modules/strip-ansi': '/data/node_modules/.strip-ansi-zyOGG1f9',
+308 silly reify   '/data/node_modules/supports-color': '/data/node_modules/.supports-color-R8CwTjWb',
+308 silly reify   '/data/node_modules/table-layout': '/data/node_modules/.table-layout-NBpvSI08',
+308 silly reify   '/data/node_modules/tar': '/data/node_modules/.tar-JvtJ6GT7',
+308 silly reify   '/data/node_modules/tldts': '/data/node_modules/.tldts-4kPArgZ5',
+308 silly reify   '/data/node_modules/.bin/tldts': '/data/node_modules/.bin/.tldts-sMnRw7z0',
+308 silly reify   '/data/node_modules/tldts-core': '/data/node_modules/.tldts-core-FZ7GOfvP',
+308 silly reify   '/data/node_modules/toidentifier': '/data/node_modules/.toidentifier-SvGyt6Rq',
+308 silly reify   '/data/node_modules/tough-cookie': '/data/node_modules/.tough-cookie-vIsWCDtx',
+308 silly reify   '/data/node_modules/tslib': '/data/node_modules/.tslib-6LOZ5WH5',
+308 silly reify   '/data/node_modules/type-is': '/data/node_modules/.type-is-WfCmT1xx',
+308 silly reify   '/data/node_modules/typedarray': '/data/node_modules/.typedarray-ca8cbBYY',
+308 silly reify   '/data/node_modules/typical': '/data/node_modules/.typical-XfiJBS59',
+308 silly reify   '/data/node_modules/uglify-js': '/data/node_modules/.uglify-js-tCFm3qey',
+308 silly reify   '/data/node_modules/.bin/uglifyjs': '/data/node_modules/.bin/.uglifyjs-F6I2ljro',
+308 silly reify   '/data/node_modules/uid-safe': '/data/node_modules/.uid-safe-nW7Kc6zu',
+308 silly reify   '/data/node_modules/uid2': '/data/node_modules/.uid2-6k8fZ13X',
+308 silly reify   '/data/node_modules/undici-types': '/data/node_modules/.undici-types-N38lcTrn',
+308 silly reify   '/data/node_modules/universalify': '/data/node_modules/.universalify-oE2Nbdzx',
+308 silly reify   '/data/node_modules/unpipe': '/data/node_modules/.unpipe-hEYDEWxS',
+308 silly reify   '/data/node_modules/util-deprecate': '/data/node_modules/.util-deprecate-vvLRni8j',
+308 silly reify   '/data/node_modules/utils-merge': '/data/node_modules/.utils-merge-m5n5po0m',
+308 silly reify   '/data/node_modules/uuid': '/data/node_modules/.uuid-4ltFvtl7',
+308 silly reify   '/data/node_modules/.bin/uuid': '/data/node_modules/.bin/.uuid-AirT9FyH',
+308 silly reify   '/data/node_modules/vary': '/data/node_modules/.vary-hU1J2ePp',
+308 silly reify   '/data/node_modules/wordwrapjs': '/data/node_modules/.wordwrapjs-aHggQsl8',
+308 silly reify   '/data/node_modules/worker-timers': '/data/node_modules/.worker-timers-60x10kqf',
+308 silly reify   '/data/node_modules/worker-timers-broker': '/data/node_modules/.worker-timers-broker-RFPVCTEE',
+308 silly reify   '/data/node_modules/worker-timers-worker': '/data/node_modules/.worker-timers-worker-7tkq0NFJ',
+308 silly reify   '/data/node_modules/wrap-ansi': '/data/node_modules/.wrap-ansi-f88q5fUg',
+308 silly reify   '/data/node_modules/ws': '/data/node_modules/.ws-B5PabsSn',
+308 silly reify   '/data/node_modules/xml2js': '/data/node_modules/.xml2js-MYxGHhwO',
+308 silly reify   '/data/node_modules/xmlbuilder': '/data/node_modules/.xmlbuilder-GSKaQskN',
+308 silly reify   '/data/node_modules/xtend': '/data/node_modules/.xtend-RyJXfljO',
+308 silly reify   '/data/node_modules/y18n': '/data/node_modules/.y18n-eIcXh3qx',
+308 silly reify   '/data/node_modules/yallist': '/data/node_modules/.yallist-nRCT2Oqy',
+308 silly reify   '/data/node_modules/yargs': '/data/node_modules/.yargs-0QWI5jwv',
+308 silly reify   '/data/node_modules/yargs-parser': '/data/node_modules/.yargs-parser-Nx4XVQCj'
+308 silly reify }
+309 silly REMOVE node_modules/yargs-parser
+310 silly REMOVE node_modules/yargs
+311 silly REMOVE node_modules/yallist
+312 silly REMOVE node_modules/y18n
+313 silly REMOVE node_modules/xtend
+314 silly REMOVE node_modules/xmlbuilder
+315 silly REMOVE node_modules/xml2js
+316 silly REMOVE node_modules/ws
+317 silly REMOVE node_modules/wrap-ansi
+318 silly REMOVE node_modules/worker-timers-worker
+319 silly REMOVE node_modules/worker-timers-broker
+320 silly REMOVE node_modules/worker-timers
+321 silly REMOVE node_modules/wordwrapjs
+322 silly REMOVE node_modules/vary
+323 silly REMOVE node_modules/uuid
+324 silly REMOVE node_modules/utils-merge
+325 silly REMOVE node_modules/util-deprecate
+326 silly REMOVE node_modules/unpipe
+327 silly REMOVE node_modules/universalify
+328 silly REMOVE node_modules/undici-types
+329 silly REMOVE node_modules/uid2
+330 silly REMOVE node_modules/uid-safe
+331 silly REMOVE node_modules/uglify-js
+332 silly REMOVE node_modules/typical
+333 silly REMOVE node_modules/typedarray
+334 silly REMOVE node_modules/type-is
+335 silly REMOVE node_modules/type-is/node_modules/media-typer
+336 silly REMOVE node_modules/tslib
+337 silly REMOVE node_modules/tough-cookie
+338 silly REMOVE node_modules/toidentifier
+339 silly REMOVE node_modules/tldts-core
+340 silly REMOVE node_modules/tldts
+341 silly REMOVE node_modules/tar
+342 silly REMOVE node_modules/tar/node_modules/yallist
+343 silly REMOVE node_modules/tar/node_modules/mkdirp
+344 silly REMOVE node_modules/table-layout
+345 silly REMOVE node_modules/supports-color
+346 silly REMOVE node_modules/strip-ansi
+347 silly REMOVE node_modules/string-width
+348 silly REMOVE node_modules/string_decoder
+349 silly REMOVE node_modules/string_decoder/node_modules/safe-buffer
+350 silly REMOVE node_modules/streamsearch
+351 silly REMOVE node_modules/statuses
+352 silly REMOVE node_modules/split2
+353 silly REMOVE node_modules/socks
+354 silly REMOVE node_modules/smart-buffer
+355 silly REMOVE node_modules/side-channel-weakmap
+356 silly REMOVE node_modules/side-channel-map
+357 silly REMOVE node_modules/side-channel-list
+358 silly REMOVE node_modules/side-channel
+359 silly REMOVE node_modules/setprototypeof
+360 silly REMOVE node_modules/serve-static
+361 silly REMOVE node_modules/send
+362 silly REMOVE node_modules/send/node_modules/ms
+363 silly REMOVE node_modules/send/node_modules/mime
+364 silly REMOVE node_modules/send/node_modules/encodeurl
+365 silly REMOVE node_modules/semver
+366 silly REMOVE node_modules/sax
+367 silly REMOVE node_modules/safer-buffer
+368 silly REMOVE node_modules/safe-buffer
+369 silly REMOVE node_modules/rfdc
+370 silly REMOVE node_modules/responselike
+371 silly REMOVE node_modules/resolve-alpn
+372 silly REMOVE node_modules/require-from-string
+373 silly REMOVE node_modules/require-directory
+374 silly REMOVE node_modules/reinterval
+375 silly REMOVE node_modules/readable-stream
+376 silly REMOVE node_modules/read
+377 silly REMOVE node_modules/raw-body
+378 silly REMOVE node_modules/range-parser
+379 silly REMOVE node_modules/random-bytes
+380 silly REMOVE node_modules/quick-lru
+381 silly REMOVE node_modules/qs
+382 silly REMOVE node_modules/pseudomap
+383 silly REMOVE node_modules/proxy-from-env
+384 silly REMOVE node_modules/proxy-addr
+385 silly REMOVE node_modules/protobufjs
+386 silly REMOVE node_modules/process-nextick-args
+387 silly REMOVE node_modules/process
+388 silly REMOVE node_modules/pause
+389 silly REMOVE node_modules/path-to-regexp
+390 silly REMOVE node_modules/passport-strategy
+391 silly REMOVE node_modules/passport-oauth2-client-password
+392 silly REMOVE node_modules/passport-http-bearer
+393 silly REMOVE node_modules/passport
+394 silly REMOVE node_modules/parseurl
+395 silly REMOVE node_modules/parse5-htmlparser2-tree-adapter
+396 silly REMOVE node_modules/parse5
+397 silly REMOVE node_modules/p-cancelable
+398 silly REMOVE node_modules/on-headers
+399 silly REMOVE node_modules/on-finished
+400 silly REMOVE node_modules/object-inspect
+401 silly REMOVE node_modules/object-assign
+402 silly REMOVE node_modules/oauth2orize
+403 silly REMOVE node_modules/number-allocator
+404 silly REMOVE node_modules/number-allocator/node_modules/ms
+405 silly REMOVE node_modules/number-allocator/node_modules/debug
+406 silly REMOVE node_modules/nth-check
+407 silly REMOVE node_modules/normalize-url
+408 silly REMOVE node_modules/nopt
+409 silly REMOVE node_modules/node-watch
+410 silly REMOVE node_modules/node-red-contrib-influxdb3
+411 silly REMOVE node_modules/node-red-admin
+412 silly REMOVE node_modules/node-red
+413 silly REMOVE node_modules/negotiator
+414 silly REMOVE node_modules/mute-stream
+415 silly REMOVE node_modules/mustache
+416 silly REMOVE node_modules/multer
+417 silly REMOVE node_modules/ms
+418 silly REMOVE node_modules/mqtt-packet
+419 silly REMOVE node_modules/mqtt-packet/node_modules/ms
+420 silly REMOVE node_modules/mqtt-packet/node_modules/debug
+421 silly REMOVE node_modules/mqtt
+422 silly REMOVE node_modules/mqtt/node_modules/ws
+423 silly REMOVE node_modules/mqtt/node_modules/ms
+424 silly REMOVE node_modules/mqtt/node_modules/lru-cache
+425 silly REMOVE node_modules/mqtt/node_modules/debug
+426 silly REMOVE node_modules/moment-timezone
+427 silly REMOVE node_modules/moment
+428 silly REMOVE node_modules/mkdirp
+429 silly REMOVE node_modules/minizlib
+430 silly REMOVE node_modules/minipass
+431 silly REMOVE node_modules/minimist
+432 silly REMOVE node_modules/mimic-response
+433 silly REMOVE node_modules/mime-types
+434 silly REMOVE node_modules/mime-db
+435 silly REMOVE node_modules/mime
+436 silly REMOVE node_modules/methods
+437 silly REMOVE node_modules/merge-descriptors
+438 silly REMOVE node_modules/memorystore
+439 silly REMOVE node_modules/memorystore/node_modules/ms
+440 silly REMOVE node_modules/memorystore/node_modules/debug
+441 silly REMOVE node_modules/media-typer
+442 silly REMOVE node_modules/math-intrinsics
+443 silly REMOVE node_modules/lru-cache
+444 silly REMOVE node_modules/lowercase-keys
+445 silly REMOVE node_modules/long
+446 silly REMOVE node_modules/lodash.clonedeep
+447 silly REMOVE node_modules/lodash.camelcase
+448 silly REMOVE node_modules/keyv
+449 silly REMOVE node_modules/jsonfile
+450 silly REMOVE node_modules/jsonata
+451 silly REMOVE node_modules/json-stringify-safe
+452 silly REMOVE node_modules/json-schema-traverse
+453 silly REMOVE node_modules/json-buffer
+454 silly REMOVE node_modules/json-bignum
+455 silly REMOVE node_modules/js-yaml
+456 silly REMOVE node_modules/js-sdsl
+457 silly REMOVE node_modules/is-utf8
+458 silly REMOVE node_modules/is-fullwidth-code-point
+459 silly REMOVE node_modules/ipaddr.js
+460 silly REMOVE node_modules/ip-address
+461 silly REMOVE node_modules/inherits
+462 silly REMOVE node_modules/ieee754
+463 silly REMOVE node_modules/iconv-lite
+464 silly REMOVE node_modules/i18next
+465 silly REMOVE node_modules/https-proxy-agent
+466 silly REMOVE node_modules/https-proxy-agent/node_modules/ms
+467 silly REMOVE node_modules/https-proxy-agent/node_modules/debug
+468 silly REMOVE node_modules/http2-wrapper
+469 silly REMOVE node_modules/http-errors
+470 silly REMOVE node_modules/http-cache-semantics
+471 silly REMOVE node_modules/htmlparser2
+472 silly REMOVE node_modules/hpagent
+473 silly REMOVE node_modules/help-me
+474 silly REMOVE node_modules/hasown
+475 silly REMOVE node_modules/hash-sum
+476 silly REMOVE node_modules/has-tostringtag
+477 silly REMOVE node_modules/has-symbols
+478 silly REMOVE node_modules/has-flag
+479 silly REMOVE node_modules/grpc-web
+480 silly REMOVE node_modules/graceful-fs
+481 silly REMOVE node_modules/got
+482 silly REMOVE node_modules/gopd
+483 silly REMOVE node_modules/get-stream
+484 silly REMOVE node_modules/get-proto
+485 silly REMOVE node_modules/get-intrinsic
+486 silly REMOVE node_modules/get-caller-file
+487 silly REMOVE node_modules/function-bind
+488 silly REMOVE node_modules/fs-extra
+489 silly REMOVE node_modules/fresh
+490 silly REMOVE node_modules/forwarded
+491 silly REMOVE node_modules/form-data-encoder
+492 silly REMOVE node_modules/form-data
+493 silly REMOVE node_modules/follow-redirects
+494 silly REMOVE node_modules/flatbuffers
+495 silly REMOVE node_modules/find-replace
+496 silly REMOVE node_modules/finalhandler
+497 silly REMOVE node_modules/fast-uri
+498 silly REMOVE node_modules/fast-unique-numbers
+499 silly REMOVE node_modules/fast-deep-equal
+500 silly REMOVE node_modules/express-session
+501 silly REMOVE node_modules/express-session/node_modules/safe-buffer
+502 silly REMOVE node_modules/express-session/node_modules/cookie-signature
+503 silly REMOVE node_modules/express
+504 silly REMOVE node_modules/express/node_modules/safe-buffer
+505 silly REMOVE node_modules/express/node_modules/cookie
+506 silly REMOVE node_modules/events
+507 silly REMOVE node_modules/event-target-shim
+508 silly REMOVE node_modules/etag
+509 silly REMOVE node_modules/escape-html
+510 silly REMOVE node_modules/escalade
+511 silly REMOVE node_modules/es-set-tostringtag
+512 silly REMOVE node_modules/es-object-atoms
+513 silly REMOVE node_modules/es-errors
+514 silly REMOVE node_modules/es-define-property
+515 silly REMOVE node_modules/entities
+516 silly REMOVE node_modules/enquirer
+517 silly REMOVE node_modules/encodeurl
+518 silly REMOVE node_modules/emoji-regex
+519 silly REMOVE node_modules/ee-first
+520 silly REMOVE node_modules/dunder-proto
+521 silly REMOVE node_modules/domutils
+522 silly REMOVE node_modules/domhandler
+523 silly REMOVE node_modules/domelementtype
+524 silly REMOVE node_modules/dom-serializer
+525 silly REMOVE node_modules/destroy
+526 silly REMOVE node_modules/depd
+527 silly REMOVE node_modules/denque
+528 silly REMOVE node_modules/delayed-stream
+529 silly REMOVE node_modules/defer-to-connect
+530 silly REMOVE node_modules/decompress-response
+531 silly REMOVE node_modules/decompress-response/node_modules/mimic-response
+532 silly REMOVE node_modules/debug
+533 silly REMOVE node_modules/css-what
+534 silly REMOVE node_modules/css-select
+535 silly REMOVE node_modules/cronosjs
+536 silly REMOVE node_modules/cors
+537 silly REMOVE node_modules/cookie-signature
+538 silly REMOVE node_modules/cookie-parser
+539 silly REMOVE node_modules/cookie
+540 silly REMOVE node_modules/content-type
+541 silly REMOVE node_modules/content-disposition
+542 silly REMOVE node_modules/content-disposition/node_modules/safe-buffer
+543 silly REMOVE node_modules/concat-stream
+544 silly REMOVE node_modules/concat-stream/node_modules/readable-stream
+545 silly REMOVE node_modules/commist
+546 silly REMOVE node_modules/command-line-usage
+547 silly REMOVE node_modules/command-line-args
+548 silly REMOVE node_modules/combined-stream
+549 silly REMOVE node_modules/colors
+550 silly REMOVE node_modules/color-name
+551 silly REMOVE node_modules/color-convert
+552 silly REMOVE node_modules/clone
+553 silly REMOVE node_modules/cliui
+554 silly REMOVE node_modules/cli-table
+555 silly REMOVE node_modules/chownr
+556 silly REMOVE node_modules/cheerio-select
+557 silly REMOVE node_modules/cheerio
+558 silly REMOVE node_modules/chalk-template
+559 silly REMOVE node_modules/chalk
+560 silly REMOVE node_modules/call-bound
+561 silly REMOVE node_modules/call-bind-apply-helpers
+562 silly REMOVE node_modules/cacheable-request
+563 silly REMOVE node_modules/cacheable-lookup
+564 silly REMOVE node_modules/bytes
+565 silly REMOVE node_modules/busboy
+566 silly REMOVE node_modules/buffer-from
+567 silly REMOVE node_modules/buffer
+568 silly REMOVE node_modules/boolbase
+569 silly REMOVE node_modules/body-parser
+570 silly REMOVE node_modules/body-parser/node_modules/raw-body
+571 silly REMOVE node_modules/body-parser/node_modules/iconv-lite
+572 silly REMOVE node_modules/bl
+573 silly REMOVE node_modules/bcryptjs
+574 silly REMOVE node_modules/basic-auth
+575 silly REMOVE node_modules/base64-js
+576 silly REMOVE node_modules/axios
+577 silly REMOVE node_modules/asynckit
+578 silly REMOVE node_modules/async-mutex
+579 silly REMOVE node_modules/array-flatten
+580 silly REMOVE node_modules/array-back
+581 silly REMOVE node_modules/argparse
+582 silly REMOVE node_modules/append-field
+583 silly REMOVE node_modules/apache-arrow
+584 silly REMOVE node_modules/apache-arrow/node_modules/undici-types
+585 silly REMOVE node_modules/apache-arrow/node_modules/@types/node
+586 silly REMOVE node_modules/ansi-styles
+587 silly REMOVE node_modules/ansi-regex
+588 silly REMOVE node_modules/ansi-colors
+589 silly REMOVE node_modules/ajv
+590 silly REMOVE node_modules/agent-base
+591 silly REMOVE node_modules/agent-base/node_modules/ms
+592 silly REMOVE node_modules/agent-base/node_modules/debug
+593 silly REMOVE node_modules/acorn-walk
+594 silly REMOVE node_modules/acorn
+595 silly REMOVE node_modules/accepts
+596 silly REMOVE node_modules/abort-controller
+597 silly REMOVE node_modules/abbrev
+598 silly REMOVE node_modules/@types/ws
+599 silly REMOVE node_modules/@types/readable-stream
+600 silly REMOVE node_modules/@types/node
+601 silly REMOVE node_modules/@types/http-cache-semantics
+602 silly REMOVE node_modules/@types/command-line-usage
+603 silly REMOVE node_modules/@types/command-line-args
+604 silly REMOVE node_modules/@szmarczak/http-timer
+605 silly REMOVE node_modules/@swc/helpers
+606 silly REMOVE node_modules/@sindresorhus/is
+607 silly REMOVE node_modules/@protobufjs/utf8
+608 silly REMOVE node_modules/@protobufjs/pool
+609 silly REMOVE node_modules/@protobufjs/path
+610 silly REMOVE node_modules/@protobufjs/inquire
+611 silly REMOVE node_modules/@protobufjs/float
+612 silly REMOVE node_modules/@protobufjs/fetch
+613 silly REMOVE node_modules/@protobufjs/eventemitter
+614 silly REMOVE node_modules/@protobufjs/codegen
+615 silly REMOVE node_modules/@protobufjs/base64
+616 silly REMOVE node_modules/@protobufjs/aspromise
+617 silly REMOVE node_modules/@protobuf-ts/runtime-rpc
+618 silly REMOVE node_modules/@protobuf-ts/runtime
+619 silly REMOVE node_modules/@protobuf-ts/grpcweb-transport
+620 silly REMOVE node_modules/@protobuf-ts/grpc-transport
+621 silly REMOVE node_modules/@node-rs/bcrypt-linux-x64-musl
+622 silly REMOVE node_modules/@node-rs/bcrypt
+623 silly REMOVE node_modules/@node-red/util
+624 silly REMOVE node_modules/@node-red/runtime
+625 silly REMOVE node_modules/@node-red/registry
+626 silly REMOVE node_modules/@node-red/nodes
+627 silly REMOVE node_modules/@node-red/editor-client
+628 silly REMOVE node_modules/@node-red/editor-api
+629 silly REMOVE node_modules/@js-sdsl/ordered-map
+630 silly REMOVE node_modules/@isaacs/fs-minipass
+631 silly REMOVE node_modules/@influxdata/influxdb3-client
+632 silly REMOVE node_modules/@grpc/proto-loader
+633 silly REMOVE node_modules/@grpc/grpc-js
+634 silly REMOVE node_modules/@babel/runtime
+635 verbose cwd /data
+636 verbose os Linux 6.6.87.2-microsoft-standard-WSL2
+637 verbose node v20.19.5
+638 verbose npm  v10.8.2
+639 verbose exit 0
+640 info ok

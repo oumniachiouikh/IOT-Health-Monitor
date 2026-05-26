@@ -1,0 +1,12 @@
+{
+    "name": "node-red-project",
+    "description": "A Node-RED Project",
+    "version": "0.0.1",
+    "private": true,
+    "dependencies": {
+        "@cameo69/node-red-ratelimit": "~0.0.18",
+        "node-red-contrib-influxdb": "~0.7.0",
+        "node-red-dashboard": "~3.6.6",
+        "node-red-node-email": "~5.0.1"
+    }
+}

@@ -1,0 +1,61 @@
+version: '3.7'
+services:
+  # 1. MQTT Broker (Mosquitto) - Handles communication from microcontrollers
+  mosquitto:
+    image: eclipse-mosquitto
+    container_name: mosquitto
+    restart: always
+    ports:
+      - "1883:1883" # Standard MQTT port, required for ESP32 and Nano 33 IoT
+      - "9001:9001" # Websockets port
+    volumes:
+      # These folders store persistence and configuration for Mosquitto
+      - ./mosquitto/config:/mosquitto/config
+      - ./mosquitto/data:/mosquitto/data
+      
+  # [cite_start]2. Time-Series Database (InfluxDB) - MANDATORY component [cite: 26]
+  influxdb:
+    image: influxdb:1.8
+    container_name: influxdb
+    restart: always
+    ports:
+      - "8086:8086" # InfluxDB API port
+    volumes:
+      # This ensures your sensor data is saved on the host machine
+      - ./influxdb/data:/var/lib/influxdb
+    environment:
+      # Sets up the mandatory database for your project
+      - INFLUXDB_ADMIN_ENABLED=true
+      - INFLUXDB_DB=heart_data
+      - INFLUXDB_ADMIN_USER=admin
+      - INFLUXDB_ADMIN_PASSWORD=admin1234
+    
+  # [cite_start]3. Automation and Logic (Node-RED) - MANDATORY component [cite: 25]
+  node-red:
+    image: nodered/node-red
+    container_name: node-red
+    restart: always
+    ports:
+      - "1880:1880" # Node-RED UI port
+    volumes:
+      # This saves all your Node-RED flows and settings
+      - ./node-red/data:/data
+    # Ensures the Broker and DB are running before Node-RED starts its logic
+    depends_on:
+      - mosquitto
+      - influxdb
+    environment:
+      - TZ=Europe/Paris # Adjust timezone as needed
+
+  # [cite_start]4. Visualization (Grafana) - MANDATORY component [cite: 26]
+  grafana:
+    image: grafana/grafana
+    container_name: grafana
+    restart: always
+    ports:
+      - "3000:3000" # Grafana UI port
+    volumes:
+      # This saves your dashboards and Grafana configurations
+      - ./grafana/data:/var/lib/grafana
+    depends_on:
+      - influxdb
